@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Aegis: Burn & Runway",
+  "short_name": "Aegis",
+  "description": "A private cash-burn and financial runway instrument for solopreneurs.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/manus-storage/aegis-shield-mark_44e4f4cd.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
